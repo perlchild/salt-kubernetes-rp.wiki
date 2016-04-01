@@ -12,6 +12,7 @@
     kubectl cluster-info
 
 This returns
+
     Kubernetes master is running at https://52.0.84.8
     Elasticsearch is running at https://52.0.84.8/api/v1/proxy/namespaces/kube-system/services/elasticsearch-logging
     Heapster is running at https://52.0.84.8/api/v1/proxy/namespaces/kube-system/services/heapster
