@@ -24,7 +24,9 @@ This returns
     Grafana is running at https://52.0.84.8/api/v1/proxy/namespaces/kube-system/services/monitoring-grafana
     InfluxDB is running at https://52.0.84.8/api/v1/proxy/namespaces/kube-system/services/monitoring-influxdb`
 
-    `cd ~/kubernetes/examples/javaee
+***
+
+    cd ~/kubernetes/examples/javaee
     kubectl create -f .
     service "pxc-cluster" created
     service "pxc-node1" created
@@ -33,4 +35,3 @@ This returns
     replicationcontroller "pxc-node2" created
     service "pxc-node3" created
     replicationcontroller "pxc-node3" created
-`
