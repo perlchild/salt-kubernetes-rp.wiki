@@ -28,6 +28,12 @@ This returns
 
     cd ~/kubernetes/examples/javaee
     kubectl create -f .
+    pod "mysql-pod" created
+    service "mysql-service" created
+    replicationcontroller "wildfly-rc" created
+
+    cd ~/kubernetes/examples/mysql-galera
+    kubectl create -f .
     service "pxc-cluster" created
     service "pxc-node1" created
     replicationcontroller "pxc-node1" created
